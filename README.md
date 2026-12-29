@@ -19,20 +19,6 @@ A beginner-friendly message censoring application built using Python. This termi
 - Python 3
 - `re` (Regular Expressions) module
 
-## 📂 Project Structure
-
-```text
-python-message-censor/
-│
-├── main.py
-├── README.md
-├── requirements.txt
-├── .gitignore
-│
-└── tests/
-    └── test_main.py
-```
-
 ## 📥 Installation
 
 **1. Clone the repository**
